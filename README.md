@@ -1,16 +1,11 @@
-## Hi there 👋
+# About me
+Hi! I’m Cheikh Ahmed Tidiane Sarr Ndiaye, an engineering student at Centrale Casablanca passionate about technology, especially AI, data science, robotics, and full‑stack development.
+I love building things, learning new skills, and working on real projects that combine creativity and engineering.
+I’m currently looking for opportunities to collaborate on:
 
-<!--
-**Tidianesarrndiaye/Tidianesarrndiaye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI & Machine Learning projects
+- Data analysis and visualization
+- Web or mobile app development
+  
+Feel free to reach out anytime: +212 641 401 705
+(Yes, I’m serious: I still can’t make a proper omelette.)
